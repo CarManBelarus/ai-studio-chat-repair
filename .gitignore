@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+.clasprc.json
+.sync_orchestrator_state.json
+
+# Generated outputs and exported AI Studio chat dumps
+*_for_new_chat.md
+*_system_instruction.txt
+*_repaired.json
+*.json
+!appsscript.json
